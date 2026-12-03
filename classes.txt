@@ -1,0 +1,10 @@
+door scratch
+ceiling discoloration
+floor tile discoloration
+wall discoloration
+window hole
+floor tile crack
+wall surface damage
+ceiling surface damage
+door surface damage
+wall hole

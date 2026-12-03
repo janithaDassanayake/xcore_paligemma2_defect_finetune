@@ -1,0 +1,8 @@
+torch==2.4.1
+transformers==4.57.3
+peft==0.17.1
+bitsandbytes==0.50.2
+accelerate==1.15.0
+numpy
+pillow
+matplotlib

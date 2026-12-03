@@ -1,0 +1,1733 @@
+{
+ "results": true,
+ "summary": {
+  "original_metrics_reproduced": {
+   "images": 125,
+   "overall_accuracy": 92.8,
+   "overall_fully_correct": 65.6,
+   "overall_box_recall_iou50": 68.27956989247312,
+   "overall_box_precision_iou50": 79.87421383647799,
+   "overall_box_f1_iou50": 73.6231884057971,
+   "images_with_full_image_box": 7,
+   "defect_free_images": 0,
+   "defect_free_false_alarm": null
+  },
+  "extended_metrics": {
+   "overall_box_recall_iou30": 73.65591397849462,
+   "overall_box_precision_iou30": 86.16352201257861,
+   "overall_box_f1_iou30": 79.42028985507245,
+   "box_f1_iou50_fragments_merged": 80.0,
+   "box_recall_iou50_fragments_merged": 77.19298245614036,
+   "box_precision_iou50_fragments_merged": 83.01886792452831,
+   "defect_type_accuracy_surface_agnostic": 100.0,
+   "box_f1_iou50_surface_agnostic": 80.0,
+   "mean_region_iou": 70.57595021962199,
+   "mean_gt_coverage": 82.58158176958403
+  },
+  "per_class": {
+   "door scratch": {
+    "images": 2,
+    "accuracy": 100.0,
+    "precision": 100.0,
+    "fully_correct": 100.0,
+    "boxes": 2,
+    "box_recall_iou50": 100.0,
+    "box_precision_iou50": 100.0,
+    "box_f1_iou50": 100.0,
+    "box_f1_iou30": 100.0,
+    "box_f1_iou50_fragments_merged": 100.0,
+    "region_iou": 89.9781780179783
+   },
+   "ceiling discoloration": {
+    "images": 13,
+    "accuracy": 92.3076923076923,
+    "precision": 80.0,
+    "fully_correct": 53.84615384615385,
+    "boxes": 19,
+    "box_recall_iou50": 52.63157894736842,
+    "box_precision_iou50": 66.66666666666667,
+    "box_f1_iou50": 58.8235294117647,
+    "box_f1_iou30": 58.8235294117647,
+    "box_f1_iou50_fragments_merged": 60.60606060606061,
+    "region_iou": 61.93734707670265
+   },
+   "floor tile discoloration": {
+    "images": 14,
+    "accuracy": 100.0,
+    "precision": 100.0,
+    "fully_correct": 71.42857142857143,
+    "boxes": 21,
+    "box_recall_iou50": 66.66666666666667,
+    "box_precision_iou50": 82.3529411764706,
+    "box_f1_iou50": 73.6842105263158,
+    "box_f1_iou30": 84.21052631578948,
+    "box_f1_iou50_fragments_merged": 83.33333333333334,
+    "region_iou": 76.58857136764549
+   },
+   "wall discoloration": {
+    "images": 13,
+    "accuracy": 76.92307692307692,
+    "precision": 90.9090909090909,
+    "fully_correct": 46.15384615384615,
+    "boxes": 20,
+    "box_recall_iou50": 55.0,
+    "box_precision_iou50": 68.75,
+    "box_f1_iou50": 61.111111111111114,
+    "box_f1_iou30": 66.66666666666667,
+    "box_f1_iou50_fragments_merged": 72.72727272727273,
+    "region_iou": 60.50995306595882
+   },
+   "window hole": {
+    "images": 14,
+    "accuracy": 100.0,
+    "precision": 100.0,
+    "fully_correct": 64.28571428571429,
+    "boxes": 22,
+    "box_recall_iou50": 50.0,
+    "box_precision_iou50": 73.33333333333333,
+    "box_f1_iou50": 59.45945945945946,
+    "box_f1_iou30": 75.67567567567568,
+    "box_f1_iou50_fragments_merged": 81.25000000000001,
+    "region_iou": 75.05498251963743
+   },
+   "floor tile crack": {
+    "images": 14,
+    "accuracy": 100.0,
+    "precision": 100.0,
+    "fully_correct": 78.57142857142857,
+    "boxes": 21,
+    "box_recall_iou50": 76.19047619047619,
+    "box_precision_iou50": 88.88888888888889,
+    "box_f1_iou50": 82.05128205128206,
+    "box_f1_iou30": 87.17948717948718,
+    "box_f1_iou50_fragments_merged": 84.21052631578948,
+    "region_iou": 78.18210001634543
+   },
+   "wall surface damage": {
+    "images": 13,
+    "accuracy": 76.92307692307692,
+    "precision": 83.33333333333333,
+    "fully_correct": 53.84615384615385,
+    "boxes": 18,
+    "box_recall_iou50": 72.22222222222223,
+    "box_precision_iou50": 76.47058823529412,
+    "box_f1_iou50": 74.28571428571429,
+    "box_f1_iou30": 80.0,
+    "box_f1_iou50_fragments_merged": 76.47058823529412,
+    "region_iou": 54.24806832414295
+   },
+   "ceiling surface damage": {
+    "images": 14,
+    "accuracy": 92.85714285714286,
+    "precision": 81.25,
+    "fully_correct": 57.142857142857146,
+    "boxes": 22,
+    "box_recall_iou50": 68.18181818181819,
+    "box_precision_iou50": 71.42857142857143,
+    "box_f1_iou50": 69.76744186046511,
+    "box_f1_iou30": 74.4186046511628,
+    "box_f1_iou50_fragments_merged": 71.42857142857143,
+    "region_iou": 71.23784578235644
+   },
+   "door surface damage": {
+    "images": 14,
+    "accuracy": 92.85714285714286,
+    "precision": 100.0,
+    "fully_correct": 64.28571428571429,
+    "boxes": 23,
+    "box_recall_iou50": 78.26086956521739,
+    "box_precision_iou50": 85.71428571428571,
+    "box_f1_iou50": 81.81818181818181,
+    "box_f1_iou30": 86.36363636363637,
+    "box_f1_iou50_fragments_merged": 88.3720930232558,
+    "region_iou": 70.51510427235958
+   },
+   "wall hole": {
+    "images": 14,
+    "accuracy": 100.0,
+    "precision": 100.0,
+    "fully_correct": 92.85714285714286,
+    "boxes": 18,
+    "box_recall_iou50": 94.44444444444444,
+    "box_precision_iou50": 100.0,
+    "box_f1_iou50": 97.14285714285712,
+    "box_f1_iou30": 97.14285714285712,
+    "box_f1_iou50_fragments_merged": 97.14285714285712,
+    "region_iou": 81.63551256653668
+   }
+  },
+  "defect_free_images": 0,
+  "defect_free_false_alarm": null,
+  "metric_notes": {
+   "box_*_iou50": "Class-aware one-to-one greedy matching, IoU>=0.5.",
+   "box_f1_iou30": "Same matching at IoU>=0.3, commonly used for thin / irregular defects.",
+   "box_*_fragments_merged": "Same-class boxes that overlap or lie within 20/1024 of each other are merged into one enclosing box, identically on GT and predictions.",
+   "*_surface_agnostic": "Label reduced to defect type (e.g. 'wall discoloration' -> 'discoloration').",
+   "mean_region_iou": "Per image and class: IoU between the union of GT boxes and the union of predicted boxes.",
+   "mean_gt_coverage": "Fraction of GT area covered by same-class predictions."
+  }
+ },
+ "records": [
+  {
+   "image": "images/sample_0001.jpg",
+   "gt": "<loc0234><loc0655><loc0475><loc0876> door surface damage ; <loc0582><loc0040><loc0980><loc0411> door surface damage",
+   "pred": "<loc0241><loc0651><loc0475><loc0869> door surface damage ; <loc0597><loc0076><loc0961><loc0382> door surface damage ; <loc0348><loc0183><loc0440><loc0270> door surface damage",
+   "matched_iou50": 2,
+   "gt_boxes": 2,
+   "pred_boxes": 3,
+   "best_iou_per_gt": [
+    0.924,
+    0.754
+   ],
+   "error_cause": "extra boxes"
+  },
+  {
+   "image": "images/sample_0002.jpg",
+   "gt": "<loc0035><loc0080><loc0555><loc0225> floor tile discoloration ; <loc0037><loc0231><loc0558><loc0406> floor tile discoloration ; <loc0047><loc0412><loc0539><loc0563> floor tile discoloration",
+   "pred": "<loc0039><loc0110><loc0556><loc0528> floor tile discoloration",
+   "matched_iou50": 0,
+   "gt_boxes": 3,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.256,
+    0.417,
+    0.245
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0003.jpg",
+   "gt": "<loc0573><loc0622><loc0856><loc0973> door surface damage",
+   "pred": "<loc0554><loc0649><loc0865><loc0973> door surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.846
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0004.jpg",
+   "gt": "<loc0057><loc0605><loc0453><loc0821> wall surface damage",
+   "pred": "<loc0058><loc0611><loc0450><loc0825> ceiling surface damage",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0
+   ],
+   "error_cause": "wrong class"
+  },
+  {
+   "image": "images/sample_0005.jpg",
+   "gt": "<loc0134><loc0091><loc0456><loc0377> floor tile discoloration",
+   "pred": "<loc0136><loc0110><loc0446><loc0372> floor tile discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.882
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0006.jpg",
+   "gt": "<loc0160><loc0633><loc0260><loc0822> window hole",
+   "pred": "<loc0165><loc0618><loc0264><loc0812> window hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.806
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0007.jpg",
+   "gt": "<loc0588><loc0131><loc0968><loc0261> window hole",
+   "pred": "<loc0613><loc0120><loc0976><loc0271> window hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.795
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0008.jpg",
+   "gt": "<loc0034><loc0053><loc0409><loc0305> ceiling surface damage ; <loc0734><loc0109><loc0862><loc0372> ceiling surface damage",
+   "pred": "<loc0038><loc0046><loc0414><loc0310> ceiling surface damage ; <loc0733><loc0120><loc0856><loc0384> ceiling surface damage",
+   "matched_iou50": 2,
+   "gt_boxes": 2,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.932,
+    0.869
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0009.jpg",
+   "gt": "<loc0083><loc0070><loc0420><loc0459> ceiling discoloration",
+   "pred": "<loc0090><loc0093><loc0425><loc0481> ceiling discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.861
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0010.jpg",
+   "gt": "<loc0045><loc0325><loc0301><loc0402> floor tile crack",
+   "pred": "<loc0064><loc0319><loc0309><loc0406> floor tile crack",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.801
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0011.jpg",
+   "gt": "<loc0052><loc0098><loc0335><loc0456> floor tile crack ; <loc0768><loc0598><loc0936><loc0976> floor tile crack ; <loc0074><loc0630><loc0352><loc0722> floor tile crack",
+   "pred": "<loc0025><loc0115><loc0339><loc0467> floor tile crack ; <loc0774><loc0612><loc0931><loc0977> floor tile crack ; <loc0071><loc0627><loc0340><loc0726> floor tile crack",
+   "matched_iou50": 3,
+   "gt_boxes": 3,
+   "pred_boxes": 3,
+   "best_iou_per_gt": [
+    0.837,
+    0.898,
+    0.882
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0012.jpg",
+   "gt": "<loc0238><loc0060><loc0599><loc0300> wall discoloration ; <loc0231><loc0304><loc0577><loc0539> wall discoloration ; <loc0236><loc0543><loc0576><loc0807> wall discoloration",
+   "pred": "<loc0240><loc0097><loc0608><loc0810> wall discoloration",
+   "matched_iou50": 0,
+   "gt_boxes": 3,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.264,
+    0.299,
+    0.337
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0013.jpg",
+   "gt": "<loc0305><loc0684><loc0446><loc0862> wall surface damage ; <loc0676><loc0044><loc0924><loc0431> wall surface damage ; <loc0726><loc0804><loc0822><loc0915> wall surface damage",
+   "pred": "<loc0306><loc0681><loc0444><loc0858> wall surface damage ; <loc0683><loc0054><loc0948><loc0402> wall surface damage ; <loc0729><loc0801><loc0829><loc0918> wall surface damage",
+   "matched_iou50": 3,
+   "gt_boxes": 3,
+   "pred_boxes": 3,
+   "best_iou_per_gt": [
+    0.941,
+    0.804,
+    0.858
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0014.jpg",
+   "gt": "<loc0675><loc0696><loc0863><loc0843> door surface damage ; <loc0102><loc0555><loc0414><loc0942> door surface damage ; <loc0088><loc0353><loc0325><loc0460> door surface damage",
+   "pred": "<loc0679><loc0689><loc0856><loc0847> door surface damage ; <loc0112><loc0541><loc0402><loc0940> door surface damage ; <loc0107><loc0353><loc0307><loc0449> door surface damage",
+   "matched_iou50": 3,
+   "gt_boxes": 3,
+   "pred_boxes": 3,
+   "best_iou_per_gt": [
+    0.88,
+    0.895,
+    0.757
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0015.jpg",
+   "gt": "<loc0690><loc0793><loc0994><loc0909> wall hole ; <loc0228><loc0644><loc0461><loc0831> wall hole ; <loc0257><loc0116><loc0476><loc0416> wall hole",
+   "pred": "<loc0695><loc0791><loc1013><loc0913> wall hole ; <loc0236><loc0643><loc0462><loc0826> wall hole",
+   "matched_iou50": 2,
+   "gt_boxes": 3,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.881,
+    0.931,
+    0.0
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0016.jpg",
+   "gt": "<loc0570><loc0556><loc0781><loc0947> door surface damage",
+   "pred": "<loc0000><loc0000><loc1023><loc1023> door surface damage",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.079
+   ],
+   "error_cause": "whole-image box"
+  },
+  {
+   "image": "images/sample_0017.jpg",
+   "gt": "<loc0045><loc0079><loc0443><loc0434> door surface damage",
+   "pred": "<loc0075><loc0051><loc0453><loc0457> door surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.796
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0018.jpg",
+   "gt": "<loc0211><loc0160><loc0453><loc0358> wall discoloration",
+   "pred": "<loc0180><loc0180><loc0434><loc0348> wall discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.705
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0019.jpg",
+   "gt": "<loc0478><loc0516><loc0788><loc0660> wall surface damage ; <loc0504><loc0664><loc0813><loc0991> wall surface damage",
+   "pred": "<loc0484><loc0537><loc0801><loc1006> wall surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 2,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.24,
+    0.636
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0020.jpg",
+   "gt": "<loc0909><loc0036><loc0990><loc0239> window hole",
+   "pred": "<loc0907><loc0030><loc0990><loc0238> window hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.943
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0021.jpg",
+   "gt": "<loc0141><loc0079><loc0211><loc0457> floor tile crack",
+   "pred": "<loc0146><loc0099><loc0206><loc0474> floor tile crack",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.782
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0022.jpg",
+   "gt": "<loc0072><loc0127><loc0245><loc0245> wall hole",
+   "pred": "<loc0077><loc0125><loc0241><loc0246> wall hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.926
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0023.jpg",
+   "gt": "<loc0565><loc0037><loc0955><loc0291> ceiling surface damage ; <loc0563><loc0631><loc0942><loc0990> ceiling surface damage",
+   "pred": "<loc0578><loc0023><loc0973><loc0296> ceiling surface damage ; <loc0557><loc0650><loc0933><loc0996> ceiling surface damage ; <loc0054><loc0562><loc0177><loc0949> ceiling surface damage",
+   "matched_iou50": 2,
+   "gt_boxes": 2,
+   "pred_boxes": 3,
+   "best_iou_per_gt": [
+    0.862,
+    0.896
+   ],
+   "error_cause": "extra boxes"
+  },
+  {
+   "image": "images/sample_0024.jpg",
+   "gt": "<loc0237><loc0299><loc0554><loc0410> floor tile crack ; <loc0243><loc0415><loc0567><loc0691> floor tile crack",
+   "pred": "<loc0222><loc0282><loc0572><loc0712> floor tile crack",
+   "matched_iou50": 1,
+   "gt_boxes": 2,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.234,
+    0.594
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0025.jpg",
+   "gt": "<loc0656><loc0126><loc0894><loc0249> floor tile crack",
+   "pred": "<loc0658><loc0128><loc0900><loc0246> floor tile crack",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.929
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0026.jpg",
+   "gt": "<loc0158><loc0260><loc0261><loc0455> window hole",
+   "pred": "<loc0158><loc0279><loc0269><loc0469> window hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.787
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0027.jpg",
+   "gt": "<loc0671><loc0086><loc0855><loc0448> wall discoloration",
+   "pred": "<loc0678><loc0067><loc0865><loc0466> ceiling discoloration",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0
+   ],
+   "error_cause": "wrong class"
+  },
+  {
+   "image": "images/sample_0028.jpg",
+   "gt": "<loc0614><loc0598><loc0731><loc0828> wall surface damage",
+   "pred": "<loc0620><loc0586><loc0732><loc0826> ceiling surface damage",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0
+   ],
+   "error_cause": "wrong class"
+  },
+  {
+   "image": "images/sample_0029.jpg",
+   "gt": "<loc0674><loc0607><loc0991><loc0975> door surface damage",
+   "pred": "<loc0676><loc0611><loc0978><loc0968> door surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.924
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0030.jpg",
+   "gt": "<loc0052><loc0578><loc0400><loc0874> floor tile discoloration",
+   "pred": "<loc0091><loc0585><loc0363><loc0873> floor tile discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.76
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0031.jpg",
+   "gt": "<loc0032><loc0110><loc0412><loc0413> ceiling discoloration",
+   "pred": "<loc0068><loc0107><loc0419><loc0438> ceiling discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.82
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0032.jpg",
+   "gt": "<loc0682><loc0577><loc0830><loc0973> wall hole",
+   "pred": "<loc0670><loc0568><loc0837><loc0937> wall hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.796
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0033.jpg",
+   "gt": "<loc0703><loc0765><loc0954><loc0977> wall surface damage",
+   "pred": "<loc0720><loc0783><loc0936><loc0977> wall surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.787
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0034.jpg",
+   "gt": "<loc0037><loc0566><loc0302><loc0922> wall surface damage",
+   "pred": "<loc0005><loc0527><loc0252><loc0765> wall surface damage",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.388
+   ],
+   "error_cause": "box misplaced"
+  },
+  {
+   "image": "images/sample_0035.jpg",
+   "gt": "<loc0125><loc0679><loc0470><loc0812> floor tile crack ; <loc0575><loc0127><loc0975><loc0216> floor tile crack",
+   "pred": "<loc0112><loc0679><loc0461><loc0812> floor tile crack ; <loc0588><loc0124><loc0988><loc0216> floor tile crack",
+   "matched_iou50": 2,
+   "gt_boxes": 2,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.939,
+    0.907
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0036.jpg",
+   "gt": "<loc0078><loc0043><loc0458><loc0394> ceiling discoloration",
+   "pred": "<loc0081><loc0036><loc0454><loc0386> ceiling discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.941
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0037.jpg",
+   "gt": "<loc0721><loc0629><loc0907><loc0724> ceiling discoloration",
+   "pred": "<loc0717><loc0630><loc0908><loc0726> ceiling discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.944
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0038.jpg",
+   "gt": "<loc0106><loc0560><loc0362><loc0948> wall hole",
+   "pred": "<loc0085><loc0542><loc0382><loc0938> wall hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.805
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0039.jpg",
+   "gt": "<loc0616><loc0726><loc0993><loc0836> wall hole",
+   "pred": "<loc0611><loc0734><loc0962><loc0839> wall hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.82
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0040.jpg",
+   "gt": "<loc0142><loc0238><loc0347><loc0436> wall discoloration",
+   "pred": "<loc0144><loc0231><loc0350><loc0436> wall discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.943
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0041.jpg",
+   "gt": "<loc0073><loc0825><loc0292><loc0946> floor tile crack",
+   "pred": "<loc0021><loc0820><loc0391><loc0890> floor tile crack",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.373
+   ],
+   "error_cause": "box misplaced"
+  },
+  {
+   "image": "images/sample_0042.jpg",
+   "gt": "<loc0229><loc0071><loc0476><loc0221> wall discoloration",
+   "pred": "<loc0234><loc0066><loc0488><loc0213> wall discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.859
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0043.jpg",
+   "gt": "<loc0307><loc0187><loc0667><loc0553> door surface damage ; <loc0318><loc0563><loc0685><loc0896> door surface damage",
+   "pred": "<loc0317><loc0193><loc0704><loc0885> door surface damage",
+   "matched_iou50": 0,
+   "gt_boxes": 2,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.461,
+    0.435
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0044.jpg",
+   "gt": "<loc0141><loc0168><loc0434><loc0352> wall discoloration",
+   "pred": "<loc0151><loc0163><loc0438><loc0351> wall discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.924
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0045.jpg",
+   "gt": "<loc0559><loc0837><loc0865><loc0957> wall hole",
+   "pred": "<loc0581><loc0828><loc0876><loc0949> wall hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.783
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0046.jpg",
+   "gt": "<loc0598><loc0173><loc0923><loc0281> wall discoloration",
+   "pred": "<loc0625><loc0169><loc0921><loc0292> wall discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.808
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0047.jpg",
+   "gt": "<loc0662><loc0815><loc0976><loc0943> ceiling discoloration",
+   "pred": "<loc0666><loc0808><loc0959><loc0948> ceiling discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.858
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0048.jpg",
+   "gt": "<loc0606><loc0576><loc0981><loc0973> door surface damage",
+   "pred": "<loc0628><loc0597><loc0968><loc0952> door surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.811
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0049.jpg",
+   "gt": "<loc0290><loc0800><loc0365><loc0917> floor tile crack ; <loc0564><loc0579><loc0903><loc0892> floor tile crack ; <loc0208><loc0046><loc0385><loc0396> floor tile crack",
+   "pred": "<loc0000><loc0000><loc1023><loc1023> floor tile crack",
+   "matched_iou50": 0,
+   "gt_boxes": 3,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.008,
+    0.101,
+    0.059
+   ],
+   "error_cause": "whole-image box"
+  },
+  {
+   "image": "images/sample_0050.jpg",
+   "gt": "<loc0040><loc0290><loc0127><loc0403> window hole",
+   "pred": "<loc0038><loc0289><loc0136><loc0392> window hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.803
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0051.jpg",
+   "gt": "<loc0617><loc0039><loc0816><loc0429> floor tile discoloration",
+   "pred": "<loc0619><loc0043><loc0813><loc0434> floor tile discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.953
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0052.jpg",
+   "gt": "<loc0719><loc0326><loc0809><loc0463> window hole",
+   "pred": "<loc0724><loc0329><loc0818><loc0457> window hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.807
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0053.jpg",
+   "gt": "<loc0049><loc0615><loc0159><loc0824> floor tile discoloration",
+   "pred": "<loc0049><loc0616><loc0162><loc0829> floor tile discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.946
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0054.jpg",
+   "gt": "<loc0121><loc0555><loc0478><loc0946> ceiling surface damage",
+   "pred": "<loc0143><loc0564><loc0490><loc0947> ceiling surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.885
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0055.jpg",
+   "gt": "<loc0757><loc0127><loc0943><loc0307> ceiling surface damage ; <loc0566><loc0580><loc0949><loc0931> ceiling surface damage ; <loc0154><loc0647><loc0237><loc0979> ceiling surface damage",
+   "pred": "<loc0747><loc0125><loc0940><loc0311> ceiling surface damage ; <loc0553><loc0607><loc0923><loc0952> ceiling surface damage",
+   "matched_iou50": 2,
+   "gt_boxes": 3,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.904,
+    0.79,
+    0.0
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0056.jpg",
+   "gt": "<loc0790><loc0666><loc0986><loc0975> ceiling discoloration ; <loc0827><loc0041><loc0956><loc0431> ceiling discoloration",
+   "pred": "<loc0000><loc0000><loc1023><loc1023> ceiling discoloration",
+   "matched_iou50": 0,
+   "gt_boxes": 2,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.058,
+    0.048
+   ],
+   "error_cause": "whole-image box"
+  },
+  {
+   "image": "images/sample_0057.jpg",
+   "gt": "<loc0103><loc0769><loc0477><loc0948> ceiling discoloration ; <loc0091><loc0157><loc0358><loc0471> ceiling discoloration",
+   "pred": "<loc0114><loc0779><loc0487><loc0955> ceiling discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 2,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.861,
+    0.0
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0058.jpg",
+   "gt": "<loc0599><loc0608><loc0753><loc0894> ceiling surface damage",
+   "pred": "<loc0591><loc0583><loc0744><loc0881> ceiling surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.791
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0059.jpg",
+   "gt": "<loc0421><loc0289><loc0919><loc0398> ceiling surface damage ; <loc0417><loc0403><loc0931><loc0692> ceiling surface damage",
+   "pred": "<loc0423><loc0288><loc0926><loc0700> ceiling surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 2,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.261,
+    0.691
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0060.jpg",
+   "gt": "<loc0684><loc0180><loc0761><loc0341> wall hole",
+   "pred": "<loc0691><loc0165><loc0768><loc0332> wall hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.728
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0061.jpg",
+   "gt": "<loc0085><loc0760><loc0414><loc0977> floor tile crack",
+   "pred": "<loc0078><loc0751><loc0430><loc0966> floor tile crack",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.855
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0062.jpg",
+   "gt": "<loc0089><loc0049><loc0350><loc0360> floor tile discoloration",
+   "pred": "<loc0098><loc0053><loc0347><loc0366> floor tile discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.925
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0063.jpg",
+   "gt": "<loc0592><loc0642><loc0679><loc0952> ceiling surface damage",
+   "pred": "<loc0592><loc0646><loc0677><loc0947> wall surface damage",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0
+   ],
+   "error_cause": "wrong class"
+  },
+  {
+   "image": "images/sample_0064.jpg",
+   "gt": "<loc0132><loc0263><loc0622><loc0412> window hole ; <loc0105><loc0421><loc0627><loc0570> window hole ; <loc0134><loc0579><loc0615><loc0738> window hole",
+   "pred": "<loc0126><loc0265><loc0652><loc0725> window hole",
+   "matched_iou50": 0,
+   "gt_boxes": 3,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.296,
+    0.305,
+    0.283
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0065.jpg",
+   "gt": "<loc0623><loc0618><loc0923><loc0904> floor tile discoloration ; <loc0121><loc0332><loc0383><loc0406> floor tile discoloration",
+   "pred": "<loc0634><loc0618><loc0901><loc0902> floor tile discoloration ; <loc0124><loc0331><loc0383><loc0410> floor tile discoloration",
+   "matched_iou50": 2,
+   "gt_boxes": 2,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.884,
+    0.927
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0066.jpg",
+   "gt": "<loc0715><loc0144><loc0941><loc0462> floor tile discoloration ; <loc0188><loc0126><loc0386><loc0480> floor tile discoloration",
+   "pred": "<loc0708><loc0152><loc0954><loc0450> floor tile discoloration ; <loc0185><loc0121><loc0391><loc0483> floor tile discoloration",
+   "matched_iou50": 2,
+   "gt_boxes": 2,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.865,
+    0.94
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0067.jpg",
+   "gt": "<loc0094><loc0612><loc0404><loc0918> wall discoloration",
+   "pred": "<loc0000><loc0473><loc0231><loc0979> wall discoloration",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.247
+   ],
+   "error_cause": "box misplaced"
+  },
+  {
+   "image": "images/sample_0068.jpg",
+   "gt": "<loc0554><loc0578><loc0669><loc0907> floor tile crack",
+   "pred": "<loc0553><loc0576><loc0671><loc0914> floor tile crack",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.949
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0069.jpg",
+   "gt": "<loc0547><loc0087><loc0879><loc0393> window hole ; <loc0098><loc0067><loc0228><loc0145> window hole ; <loc0810><loc0549><loc0994><loc0817> window hole",
+   "pred": "<loc0000><loc0000><loc1023><loc1023> window hole",
+   "matched_iou50": 0,
+   "gt_boxes": 3,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.097,
+    0.01,
+    0.047
+   ],
+   "error_cause": "whole-image box"
+  },
+  {
+   "image": "images/sample_0070.jpg",
+   "gt": "<loc0038><loc0035><loc0438><loc0187> ceiling discoloration",
+   "pred": "<loc0000><loc0000><loc1023><loc1023> ceiling discoloration",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.058
+   ],
+   "error_cause": "whole-image box"
+  },
+  {
+   "image": "images/sample_0071.jpg",
+   "gt": "<loc0663><loc0058><loc0852><loc0240> wall hole",
+   "pred": "<loc0664><loc0056><loc0849><loc0241> wall hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.963
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0072.jpg",
+   "gt": "<loc0073><loc0033><loc0310><loc0396> wall hole",
+   "pred": "<loc0089><loc0013><loc0304><loc0419> wall hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.819
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0073.jpg",
+   "gt": "<loc0124><loc0761><loc0476><loc0977> ceiling surface damage",
+   "pred": "<loc0112><loc0759><loc0471><loc0989> ceiling surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.896
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0074.jpg",
+   "gt": "<loc0168><loc0553><loc0398><loc0671> door surface damage",
+   "pred": "<loc0138><loc0564><loc0419><loc0666> door surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.725
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0075.jpg",
+   "gt": "<loc0126><loc0256><loc0410><loc0383> wall surface damage",
+   "pred": "<loc0108><loc0264><loc0397><loc0385> wall surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.831
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0076.jpg",
+   "gt": "<loc0165><loc0579><loc0421><loc0828> door scratch",
+   "pred": "<loc0164><loc0578><loc0426><loc0833> door scratch",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.954
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0077.jpg",
+   "gt": "<loc0094><loc0552><loc0463><loc0951> ceiling surface damage",
+   "pred": "<loc0107><loc0535><loc0468><loc0940> ceiling surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.889
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0078.jpg",
+   "gt": "<loc0549><loc0603><loc0652><loc0922> wall surface damage",
+   "pred": "<loc0546><loc0612><loc0653><loc0911> wall surface damage ; <loc0050><loc0070><loc0434><loc0401> wall surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.904
+   ],
+   "error_cause": "extra boxes"
+  },
+  {
+   "image": "images/sample_0079.jpg",
+   "gt": "<loc0682><loc0057><loc0816><loc0341> wall hole",
+   "pred": "<loc0677><loc0046><loc0811><loc0333> wall hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.87
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0080.jpg",
+   "gt": "<loc0039><loc0778><loc0408><loc0983> wall discoloration",
+   "pred": "<loc0038><loc0790><loc0390><loc0988> ceiling discoloration",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0
+   ],
+   "error_cause": "wrong class"
+  },
+  {
+   "image": "images/sample_0081.jpg",
+   "gt": "<loc0562><loc0156><loc0743><loc0246> door surface damage ; <loc0085><loc0381><loc0221><loc0466> door surface damage",
+   "pred": "<loc0562><loc0156><loc0740><loc0248> door surface damage ; <loc0084><loc0375><loc0210><loc0473> door surface damage",
+   "matched_iou50": 2,
+   "gt_boxes": 2,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.962,
+    0.8
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0082.jpg",
+   "gt": "<loc0625><loc0067><loc0954><loc0448> door scratch",
+   "pred": "<loc0642><loc0078><loc0940><loc0465> door scratch",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.845
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0083.jpg",
+   "gt": "<loc0426><loc0346><loc0729><loc0574> wall discoloration ; <loc0408><loc0580><loc0751><loc0992> wall discoloration",
+   "pred": "<loc0404><loc0338><loc0750><loc0987> wall discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 2,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.308,
+    0.614
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0084.jpg",
+   "gt": "<loc0092><loc0741><loc0335><loc0951> floor tile crack",
+   "pred": "<loc0072><loc0731><loc0315><loc0943> floor tile crack",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.783
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0085.jpg",
+   "gt": "<loc0899><loc0069><loc0989><loc0299> wall discoloration ; <loc0569><loc0653><loc0817><loc0793> wall discoloration ; <loc0055><loc0729><loc0137><loc0980> wall discoloration",
+   "pred": "<loc0901><loc0066><loc0989><loc0305> wall discoloration ; <loc0551><loc0636><loc0827><loc0783> wall discoloration ; <loc0054><loc0725><loc0138><loc0985> wall discoloration",
+   "matched_iou50": 3,
+   "gt_boxes": 3,
+   "pred_boxes": 3,
+   "best_iou_per_gt": [
+    0.942,
+    0.749,
+    0.942
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0086.jpg",
+   "gt": "<loc0204><loc0544><loc0444><loc0937> door surface damage ; <loc0073><loc0275><loc0466><loc0473> door surface damage ; <loc0761><loc0203><loc0843><loc0402> door surface damage",
+   "pred": "<loc0209><loc0517><loc0450><loc0967> door surface damage ; <loc0035><loc0285><loc0430><loc0495> door surface damage",
+   "matched_iou50": 2,
+   "gt_boxes": 3,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.836,
+    0.717,
+    0.0
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0087.jpg",
+   "gt": "<loc0069><loc0188><loc0438><loc0277> wall discoloration",
+   "pred": "<loc0070><loc0185><loc0424><loc0275> ceiling discoloration",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0
+   ],
+   "error_cause": "wrong class"
+  },
+  {
+   "image": "images/sample_0088.jpg",
+   "gt": "<loc0867><loc0678><loc0971><loc0904> floor tile crack",
+   "pred": "<loc0865><loc0684><loc0974><loc0907> floor tile crack",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.918
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0089.jpg",
+   "gt": "<loc0558><loc0139><loc1014><loc0494> window hole ; <loc0537><loc0498><loc0996><loc0673> window hole",
+   "pred": "<loc0505><loc0102><loc1020><loc0698> window hole",
+   "matched_iou50": 1,
+   "gt_boxes": 2,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.527,
+    0.262
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0090.jpg",
+   "gt": "<loc0602><loc0069><loc0747><loc0402> floor tile discoloration",
+   "pred": "<loc0603><loc0046><loc0736><loc0381> floor tile discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.808
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0091.jpg",
+   "gt": "<loc0676><loc0050><loc0981><loc0321> floor tile discoloration",
+   "pred": "<loc0628><loc0057><loc1004><loc0196> floor tile discoloration",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.458
+   ],
+   "error_cause": "box misplaced"
+  },
+  {
+   "image": "images/sample_0092.jpg",
+   "gt": "<loc0196><loc0554><loc0384><loc0823> ceiling surface damage",
+   "pred": "<loc0209><loc0501><loc0446><loc0745> ceiling surface damage",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.446
+   ],
+   "error_cause": "box misplaced"
+  },
+  {
+   "image": "images/sample_0093.jpg",
+   "gt": "<loc0038><loc0184><loc0412><loc0349> wall surface damage ; <loc0550><loc0569><loc0697><loc0781> wall surface damage",
+   "pred": "<loc0044><loc0177><loc0432><loc0340> wall surface damage ; <loc0557><loc0586><loc0693><loc0768> wall surface damage",
+   "matched_iou50": 2,
+   "gt_boxes": 2,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.85,
+    0.794
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0094.jpg",
+   "gt": "<loc0037><loc0080><loc0385><loc0364> wall surface damage",
+   "pred": "<loc0009><loc0104><loc0391><loc0350> wall surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.799
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0095.jpg",
+   "gt": "<loc0555><loc0364><loc0919><loc0464> floor tile discoloration",
+   "pred": "<loc0523><loc0364><loc0928><loc0473> floor tile discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.825
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0096.jpg",
+   "gt": "<loc0783><loc0040><loc0937><loc0324> wall surface damage",
+   "pred": "<loc0785><loc0040><loc0937><loc0313> ceiling surface damage",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0
+   ],
+   "error_cause": "wrong class"
+  },
+  {
+   "image": "images/sample_0097.jpg",
+   "gt": "<loc0594><loc0628><loc0825><loc0989> door surface damage",
+   "pred": "<loc0620><loc0644><loc0854><loc0948> door surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.676
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0098.jpg",
+   "gt": "<loc0149><loc0574><loc0443><loc0902> ceiling discoloration ; <loc0553><loc0097><loc0693><loc0473> ceiling discoloration ; <loc0707><loc0601><loc0940><loc0672> ceiling discoloration",
+   "pred": "<loc0146><loc0573><loc0440><loc0896> wall discoloration ; <loc0555><loc0074><loc0708><loc0446> wall discoloration ; <loc0703><loc0600><loc0963><loc0665> wall discoloration",
+   "matched_iou50": 0,
+   "gt_boxes": 3,
+   "pred_boxes": 3,
+   "best_iou_per_gt": [
+    0,
+    0,
+    0
+   ],
+   "error_cause": "wrong class"
+  },
+  {
+   "image": "images/sample_0099.jpg",
+   "gt": "<loc0661><loc0805><loc0938><loc0930> floor tile discoloration ; <loc0221><loc0671><loc0358><loc0962> floor tile discoloration ; <loc0214><loc0220><loc0378><loc0345> floor tile discoloration",
+   "pred": "<loc0683><loc0810><loc0936><loc0940> floor tile discoloration ; <loc0232><loc0697><loc0370><loc0941> floor tile discoloration",
+   "matched_iou50": 2,
+   "gt_boxes": 3,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.817,
+    0.718,
+    0.0
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0100.jpg",
+   "gt": "<loc0053><loc0084><loc0420><loc0437> door surface damage",
+   "pred": "<loc0065><loc0067><loc0424><loc0448> wall surface damage",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0
+   ],
+   "error_cause": "wrong class"
+  },
+  {
+   "image": "images/sample_0101.jpg",
+   "gt": "<loc0633><loc0282><loc0838><loc0389> wall surface damage",
+   "pred": "<loc0655><loc0294><loc0826><loc0397> wall surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.697
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0102.jpg",
+   "gt": "<loc0564><loc0349><loc0823><loc0460> window hole",
+   "pred": "<loc0443><loc0316><loc0926><loc0468> window hole",
+   "matched_iou50": 0,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.392
+   ],
+   "error_cause": "box misplaced"
+  },
+  {
+   "image": "images/sample_0103.jpg",
+   "gt": "<loc0713><loc0223><loc0860><loc0298> floor tile crack",
+   "pred": "<loc0713><loc0225><loc0863><loc0298> floor tile crack",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.954
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0104.jpg",
+   "gt": "<loc0217><loc0357><loc0568><loc0597> ceiling discoloration ; <loc0198><loc0604><loc0580><loc0986> ceiling discoloration",
+   "pred": "<loc0188><loc0341><loc0591><loc0967> ceiling discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 2,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.334,
+    0.534
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0105.jpg",
+   "gt": "<loc0762><loc0056><loc0884><loc0379> window hole ; <loc0548><loc0635><loc0788><loc0969> window hole",
+   "pred": "<loc0760><loc0057><loc0886><loc0381> window hole ; <loc0532><loc0614><loc0780><loc0933> window hole",
+   "matched_iou50": 2,
+   "gt_boxes": 2,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.959,
+    0.767
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0106.jpg",
+   "gt": "<loc0116><loc0124><loc0441><loc0270> ceiling surface damage ; <loc0040><loc0844><loc0332><loc0985> ceiling surface damage",
+   "pred": "<loc0105><loc0131><loc0458><loc0273> ceiling surface damage ; <loc0058><loc0844><loc0313><loc0990> ceiling surface damage",
+   "matched_iou50": 2,
+   "gt_boxes": 2,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.862,
+    0.847
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0107.jpg",
+   "gt": "<loc0243><loc0509><loc0559><loc0631> window hole ; <loc0252><loc0640><loc0564><loc0784> window hole ; <loc0224><loc0793><loc0576><loc0913> window hole",
+   "pred": "<loc0220><loc0515><loc0595><loc0873> window hole",
+   "matched_iou50": 0,
+   "gt_boxes": 3,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.269,
+    0.335,
+    0.19
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0108.jpg",
+   "gt": "<loc0721><loc0568><loc0990><loc0652> floor tile discoloration",
+   "pred": "<loc0717><loc0573><loc0993><loc0655> floor tile discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.886
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0109.jpg",
+   "gt": "<loc0063><loc0292><loc0435><loc0396> ceiling surface damage",
+   "pred": "<loc0036><loc0300><loc0415><loc0387> ceiling surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.746
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0110.jpg",
+   "gt": "<loc0255><loc0548><loc0432><loc0926> ceiling discoloration ; <loc0600><loc0600><loc0807><loc0922> ceiling discoloration",
+   "pred": "<loc0250><loc0519><loc0435><loc0925> ceiling discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 2,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.886,
+    0.0
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0111.jpg",
+   "gt": "<loc0623><loc0198><loc0860><loc0293> door surface damage ; <loc0034><loc0767><loc0300><loc0890> door surface damage ; <loc0811><loc0768><loc0973><loc0873> door surface damage",
+   "pred": "<loc0610><loc0200><loc0866><loc0292> door surface damage ; <loc0040><loc0763><loc0290><loc0892> door surface damage ; <loc0825><loc0764><loc0969><loc0879> door surface damage",
+   "matched_iou50": 3,
+   "gt_boxes": 3,
+   "pred_boxes": 3,
+   "best_iou_per_gt": [
+    0.899,
+    0.899,
+    0.82
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0112.jpg",
+   "gt": "<loc0641><loc0142><loc0733><loc0225> wall hole",
+   "pred": "<loc0644><loc0137><loc0739><loc0228> wall hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.831
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0113.jpg",
+   "gt": "<loc0554><loc0628><loc0671><loc0738> floor tile discoloration ; <loc0075><loc0760><loc0417><loc0873> floor tile discoloration",
+   "pred": "<loc0000><loc0000><loc1023><loc1023> floor tile discoloration",
+   "matched_iou50": 0,
+   "gt_boxes": 2,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.012,
+    0.037
+   ],
+   "error_cause": "whole-image box"
+  },
+  {
+   "image": "images/sample_0114.jpg",
+   "gt": "<loc0779><loc0603><loc0875><loc0763> ceiling surface damage",
+   "pred": "<loc0777><loc0601><loc0875><loc0764> ceiling surface damage",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.962
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0115.jpg",
+   "gt": "<loc0568><loc0608><loc0697><loc0989> wall hole ; <loc0118><loc0586><loc0287><loc0879> wall hole ; <loc0180><loc0031><loc0291><loc0159> wall hole",
+   "pred": "<loc0577><loc0623><loc0694><loc0985> wall hole ; <loc0126><loc0608><loc0274><loc0907> wall hole ; <loc0171><loc0033><loc0283><loc0155> wall hole",
+   "matched_iou50": 3,
+   "gt_boxes": 3,
+   "pred_boxes": 3,
+   "best_iou_per_gt": [
+    0.862,
+    0.747,
+    0.821
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0116.jpg",
+   "gt": "<loc0084><loc0695><loc0433><loc0929> wall discoloration ; <loc0245><loc0080><loc0422><loc0469> wall discoloration ; <loc0668><loc0151><loc0816><loc0368> wall discoloration",
+   "pred": "<loc0077><loc0687><loc0417><loc0928> wall discoloration ; <loc0250><loc0083><loc0429><loc0476> wall discoloration",
+   "matched_iou50": 2,
+   "gt_boxes": 3,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.902,
+    0.912,
+    0.0
+   ],
+   "error_cause": "fewer boxes than GT (fragments merged / missed)"
+  },
+  {
+   "image": "images/sample_0117.jpg",
+   "gt": "<loc0279><loc0542><loc0391><loc0841> wall hole",
+   "pred": "<loc0282><loc0537><loc0395><loc0831> wall hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.895
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0118.jpg",
+   "gt": "<loc0201><loc0626><loc0373><loc0858> wall hole",
+   "pred": "<loc0204><loc0636><loc0373><loc0844> wall hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.881
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0119.jpg",
+   "gt": "<loc0090><loc0043><loc0295><loc0142> ceiling discoloration",
+   "pred": "<loc0086><loc0039><loc0301><loc0138> ceiling discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.881
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0120.jpg",
+   "gt": "<loc0622><loc0809><loc0734><loc0972> window hole",
+   "pred": "<loc0623><loc0818><loc0736><loc0974> window hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.91
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0121.jpg",
+   "gt": "<loc0160><loc0201><loc0471><loc0471> floor tile crack ; <loc0189><loc0799><loc0307><loc0937> floor tile crack",
+   "pred": "<loc0183><loc0186><loc0468><loc0490> floor tile crack ; <loc0195><loc0792><loc0301><loc0928> floor tile crack",
+   "matched_iou50": 2,
+   "gt_boxes": 2,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.822,
+    0.803
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0122.jpg",
+   "gt": "<loc0743><loc0550><loc0849><loc0632> window hole",
+   "pred": "<loc0738><loc0552><loc0851><loc0633> window hole",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.905
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0123.jpg",
+   "gt": "<loc0103><loc0579><loc0413><loc0950> wall surface damage ; <loc0079><loc0035><loc0358><loc0428> wall surface damage",
+   "pred": "<loc0099><loc0588><loc0399><loc0940> wall surface damage ; <loc0089><loc0079><loc0374><loc0425> wall surface damage",
+   "matched_iou50": 2,
+   "gt_boxes": 2,
+   "pred_boxes": 2,
+   "best_iou_per_gt": [
+    0.895,
+    0.808
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0124.jpg",
+   "gt": "<loc0671><loc0098><loc0962><loc0314> ceiling discoloration",
+   "pred": "<loc0678><loc0104><loc0977><loc0303> ceiling discoloration",
+   "matched_iou50": 1,
+   "gt_boxes": 1,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.858
+   ],
+   "error_cause": "fully correct"
+  },
+  {
+   "image": "images/sample_0125.jpg",
+   "gt": "<loc0096><loc0603><loc0400><loc0790> ceiling surface damage ; <loc0736><loc0553><loc0939><loc0952> ceiling surface damage ; <loc0542><loc0170><loc0752><loc0475> ceiling surface damage",
+   "pred": "<loc0000><loc0000><loc1023><loc1023> ceiling surface damage",
+   "matched_iou50": 0,
+   "gt_boxes": 3,
+   "pred_boxes": 1,
+   "best_iou_per_gt": [
+    0.054,
+    0.077,
+    0.061
+   ],
+   "error_cause": "whole-image box"
+  }
+ ]
+}
